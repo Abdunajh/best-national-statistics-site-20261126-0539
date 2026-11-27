@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStats — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's key statistics in one place: population, economy, health, education and labour, 2019–2024, compiled from BPS publications.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">Nusa<span>Stats</span>
+      <small>INDONESIA IN NUMBERS · BPS DATA 2019–2024</small>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/indicators" data-nav="indicators">Indicators</a>
+      <a href="#/regions" data-nav="regions">Regions</a>
+      <a href="#/data" data-nav="data">Data &amp; Method</a>
+    </nav>
+  </div>
+</header>
+<main class="page" id="app">
+  <p>Loading the statistics…</p>
+  <noscript><p>This site needs JavaScript to draw its charts and tables.
+  All figures are still listed in the data file, but the interactive
+  pages need a browser with JavaScript enabled.</p></noscript>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>NusaStats</strong> — an independent compilation of Indonesia's national
+    statistics. Figures are drawn from Badan Pusat Statistik (BPS) publications;
+    every figure names its source and year on its own page.</p>
+    <p>Data vintage 2019–2024 · Compiled November 2026 · No data leaves your
+    browser: this site makes no network requests.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="router.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
