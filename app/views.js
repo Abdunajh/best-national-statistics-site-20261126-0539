@@ -5,7 +5,8 @@
 function changeChip(ind) {
   var good = changeIsGood(ind, 2019);
   var cls = good === null ? "flat" : (good ? "good" : "bad");
-  var arrow = good === null ? "→" : (good ? "▲" : "▼");
+  var d = changeSince(ind, 2019);
+  var arrow = d > 0 ? "▲" : (d < 0 ? "▼" : "→");
   return '<div class="change ' + cls + '">' + arrow + ' ' +
     fmtChange(ind, 2019) + ' since 2019</div>';
 }
